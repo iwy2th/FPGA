@@ -1,0 +1,25 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\Hocki2_Nam4\Lap_trinh_FPGA\Lab1\simulation\modelsim
+vled_control
+!i10b 1
+!s100 E;A[e?mihYNbjRL1ENf[b0
+IS]6Cablm;J;CHbOE@Vcej0
+VCglm1>L66]OQLNVX@N>eQ1
+Z1 dD:\Hocki2_Nam4\Lap_trinh_FPGA\Lab1\simulation\modelsim
+w1736172534
+8D:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1/led_control.v
+FD:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1/led_control.v
+L0 1
+OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1736175162.873000
+!s107 D:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1/led_control.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1|D:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1/led_control.v|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work +incdir+D:/Hocki2_Nam4/Lap_trinh_FPGA/Lab1 -O0

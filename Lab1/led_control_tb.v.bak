@@ -1,0 +1,37 @@
+module led_control_tb;
+    // Định nghĩa các tín hiệu test
+    reg sw;
+    reg led_c;
+    wire led;
+    
+    // Khởi tạo module cần test
+    led_control uut (
+        .sw(sw),
+        .led_c(led_c),
+        .led(led)
+    );
+    
+    // Tạo các tín hiệu test
+    initial begin
+        // Khởi tạo giá trị
+        sw = 0;
+        led_c = 0;
+        
+        // Chờ 100ns cho mỗi trường hợp
+        #100;
+        
+        // Test các trường hợp
+        sw = 0; led_c = 0; #100;
+        sw = 0; led_c = 1; #100;
+        sw = 1; led_c = 0; #100;
+        sw = 1; led_c = 1; #100;
+        
+        $finish;
+    end
+    
+    // Tạo file để xem kết quả
+    initial begin
+        $dumpfile("led_control_test.vcd");
+        $dumpvars(0, led_control_tb);
+    end
+endmodule

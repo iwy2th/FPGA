@@ -1,0 +1,21 @@
+module led_control(
+    input sw,    // input switch
+    input led_c, // input control
+    output led   // output LED
+);
+
+    wire not_led_c;
+    wire and1_out, and2_out;
+    
+    // NOT gate
+    assign not_led_c = ~led_c;
+    
+    // AND gates
+    assign and1_out = sw & led_c;
+    assign and2_out = sw & not_led_c;
+    
+    // OR gate
+    assign led = and1_out | and2_out;
+
+endmodule
+

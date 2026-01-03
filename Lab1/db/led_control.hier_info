@@ -1,0 +1,8 @@
+|led_control
+A => and1_out.IN0
+B => and1_out.IN1
+B => and2_out.IN0
+C => and2_out.IN1
+LED << comb.DB_MAX_OUTPUT_PORT_TYPE
+
+
